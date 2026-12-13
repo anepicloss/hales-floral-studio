@@ -20,7 +20,6 @@
   <!-- Minimalist Centered-Logo Header -->
   <header class="sticky top-0 z-40 bg-[#f8f5ee]/90 backdrop-blur-md border-b border-[#e5decf]">
     <div class="max-w-7xl mx-auto px-6 py-4 grid grid-cols-3 items-center">
-      <!-- Left Links -->
       <nav class="hidden md:flex items-center gap-6 text-xs uppercase tracking-[0.18em] text-[#4b5246] justify-self-start">
         <a href="#shop" class="hover:text-[#1f241c] transition">Shop</a>
         <a href="#story" class="hover:text-[#1f241c] transition">Our Story</a>
@@ -29,12 +28,10 @@
       </nav>
       <a href="#shop" class="md:hidden text-xs uppercase tracking-widest font-medium justify-self-start">Shop</a>
 
-      <!-- Center Brand -->
       <a href="#" class="font-serif-editorial text-2xl md:text-3xl font-semibold tracking-[0.22em] uppercase text-[#1f241c] justify-self-center">
         HALES
       </a>
 
-      <!-- Right Cart Trigger -->
       <div class="justify-self-end flex items-center gap-4">
         <a href="#custom-studio" class="hidden sm:inline-block text-xs uppercase tracking-[0.16em] olive-text font-medium hover:underline">
           Custom Builder
@@ -47,10 +44,17 @@
     </div>
   </header>
 
-  <!-- 1. HERO -->
-  <section class="py-24 md:py-32 px-6 border-b border-[#e5decf] bg-gradient-to-b from-[#efe9dc] to-[#f8f5ee]">
-    <div class="max-w-5xl mx-auto text-center">
-      <p class="text-xs uppercase tracking-[0.25em] olive-text font-medium mb-4">
+  <!-- 1. HERO (Sunlit Greenhouse Backdrop) -->
+  <section class="relative py-28 md:py-36 px-6 border-b border-[#e5decf] overflow-hidden">
+    <img
+      src="images/greenhouse.jpg"
+      alt="Sunlit Botanical Greenhouse at Hales"
+      class="absolute inset-0 w-full h-full object-cover opacity-35"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-[#f8f5ee]/80 via-[#f8f5ee]/70 to-[#f8f5ee]"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto text-center">
+      <p class="text-xs uppercase tracking-[0.25em] olive-text font-semibold mb-4">
         30 W 63rd St, New York, NY • Greenhouse Blooms &amp; Custom Pottery
       </p>
       <h1 class="font-serif-editorial text-5xl sm:text-6xl md:text-7xl font-normal leading-[1.06] text-[#1f241c] mb-8">
@@ -60,22 +64,23 @@
         <a href="#shop" class="olive-bg text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 rounded-full transition">
           Shop Flowers
         </a>
-        <a href="#custom-studio" class="border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 rounded-full hover:bg-[#3f4e37]/10 transition">
+        <a href="#custom-studio" class="bg-[#f8f5ee]/90 border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 rounded-full hover:bg-[#3f4e37]/10 transition">
           Build Custom Bouquet
         </a>
       </div>
     </div>
   </section>
 
-  <!-- 2. OUR STORY -->
+  <!-- 2. OUR STORY (Artisan Pottery Maker Photo) -->
   <section id="story" class="py-20 md:py-28 px-6 border-b border-[#e5decf]">
     <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 items-center">
-      <!-- Image Slot -->
       <div class="md:col-span-6">
-        <div class="aspect-[4/5] rounded-2xl linen-card flex flex-col items-center justify-center p-8 text-center">
-          <span class="text-5xl mb-4">🌿</span>
-          <p class="font-serif-editorial text-2xl text-[#1f241c] mb-1">Seasonal Greenhouse Study</p>
-          <p class="text-xs text-[#6a7064] max-w-xs">Upload your studio photo to <code>images/studio.jpg</code> and replace this card.</p>
+        <div class="aspect-[4/5] rounded-2xl overflow-hidden linen-card shadow-sm">
+          <img
+            src="images/pottery-maker.jpg"
+            alt="Artisan crafting custom ceramic pottery vessels"
+            class="w-full h-full object-cover"
+          />
         </div>
       </div>
 
@@ -94,7 +99,7 @@
     </div>
   </section>
 
-  <!-- 3. BEST SELLERS -->
+  <!-- 3. BEST SELLERS (With Your 3 Signature Photos) -->
   <section id="shop" class="py-24 px-6 border-b border-[#e5decf]">
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
@@ -108,59 +113,71 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
-        <!-- Arrangement 1 -->
+        <!-- Arrangement 1: Fantin -->
         <div class="group flex flex-col justify-between">
           <div>
-            <div class="aspect-[4/5] rounded-2xl linen-card flex items-center justify-center mb-5 group-hover:border-[#3f4e37] transition">
-              <span class="text-6xl">💐</span>
+            <div class="aspect-[4/5] rounded-2xl overflow-hidden linen-card mb-5">
+              <img
+                src="images/fantin-arrangement.jpg"
+                alt="Fantin Arrangement"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
             </div>
             <div class="flex justify-between items-baseline mb-2">
               <h3 class="font-serif-editorial text-2xl font-medium text-[#1f241c]">Fantin Arrangement</h3>
               <span class="text-sm font-medium olive-text">$75.00</span>
             </div>
             <p class="text-xs text-[#646b5e] leading-relaxed mb-5">
-              Lush garden roses, ranunculus, and airy seasonal greens arranged in a matte ceramic vessel.
+              Lush ranunculus, garden roses, and seasonal stems arranged in a dark glass vessel.
             </p>
           </div>
-          <button onclick="addToCart('Fantin Arrangement', 75, 'Seasonal Palette • Ceramic Vessel')" class="w-full py-3 rounded-full border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3f4e37] hover:text-[#f8f5ee] transition">
+          <button onclick="addToCart('Fantin Arrangement', 75, 'Seasonal Palette • Glass Vessel')" class="w-full py-3 rounded-full border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3f4e37] hover:text-[#f8f5ee] transition">
             Add to Bag — $75
           </button>
         </div>
 
-        <!-- Arrangement 2 -->
+        <!-- Arrangement 2: Van Aelst -->
         <div class="group flex flex-col justify-between">
           <div>
-            <div class="aspect-[4/5] rounded-2xl linen-card flex items-center justify-center mb-5 group-hover:border-[#3f4e37] transition">
-              <span class="text-6xl">🌷</span>
+            <div class="aspect-[4/5] rounded-2xl overflow-hidden linen-card mb-5">
+              <img
+                src="images/van-aelst-bouquet.jpg"
+                alt="Van Aelst Bouquet"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
             </div>
             <div class="flex justify-between items-baseline mb-2">
               <h3 class="font-serif-editorial text-2xl font-medium text-[#1f241c]">Van Aelst Bouquet</h3>
               <span class="text-sm font-medium olive-text">$75.00</span>
             </div>
             <p class="text-xs text-[#646b5e] leading-relaxed mb-5">
-              Hand-tied Dutch tulips, hellebore, and trailing eucalyptus wrapped in raw linen kraft paper.
+              Fresh Dutch tulips and crisp greenery wrapped in signature kraft linen presentation.
             </p>
           </div>
-          <button onclick="addToCart('Van Aelst Bouquet', 75, 'Hand-Tied • Linen Kraft Wrap')" class="w-full py-3 rounded-full border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3f4e37] hover:text-[#f8f5ee] transition">
+          <button onclick="addToCart('Van Aelst Bouquet', 75, 'Hand-Tied • Kraft Wrap')" class="w-full py-3 rounded-full border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3f4e37] hover:text-[#f8f5ee] transition">
             Add to Bag — $75
           </button>
         </div>
 
-        <!-- Arrangement 3 -->
+        <!-- Arrangement 3: Hiroshige -->
         <div class="group flex flex-col justify-between">
           <div>
-            <div class="aspect-[4/5] rounded-2xl linen-card flex items-center justify-center mb-5 group-hover:border-[#3f4e37] transition">
-              <span class="text-6xl">🌸</span>
+            <div class="aspect-[4/5] rounded-2xl overflow-hidden linen-card mb-5">
+              <img
+                src="images/hiroshige-arrangement.jpg"
+                alt="Hiroshige Arrangement"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
             </div>
             <div class="flex justify-between items-baseline mb-2">
               <h3 class="font-serif-editorial text-2xl font-medium text-[#1f241c]">Hiroshige Arrangement</h3>
               <span class="text-sm font-medium olive-text">$75.00</span>
             </div>
             <p class="text-xs text-[#646b5e] leading-relaxed mb-5">
-              Sculptural branches, seasonal blossoms, and delicate grasses styled in smoked glassware.
+              Sculptural cherry blossom branches styled cleanly in a handmade glazed ceramic pot.
             </p>
           </div>
-          <button onclick="addToCart('Hiroshige Arrangement', 75, 'Sculptural • Smoked Glassware')" class="w-full py-3 rounded-full border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3f4e37] hover:text-[#f8f5ee] transition">
+          <button onclick="addToCart('Hiroshige Arrangement', 75, 'Sculptural • Glazed Ceramic')" class="w-full py-3 rounded-full border border-[#3f4e37] olive-text text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3f4e37] hover:text-[#f8f5ee] transition">
             Add to Bag — $75
           </button>
         </div>
@@ -230,7 +247,7 @@
     </div>
   </section>
 
-  <!-- 4. GALLERY & OCCASIONS -->
+  <!-- 4. GALLERY & OCCASIONS (With Your Remaining Real Photos) -->
   <section id="gallery" class="py-24 px-6 border-b border-[#e5decf]">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-12">
@@ -238,21 +255,32 @@
         <h2 class="font-serif-editorial text-4xl md:text-5xl text-[#1f241c] mt-2">Gallery</h2>
       </div>
       <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-5">
-        <div class="aspect-[3/4] rounded-2xl linen-card flex flex-col items-center justify-center p-6 text-center">
-          <span class="text-4xl mb-3">🌿</span>
-          <p class="font-serif-editorial text-xl">Weddings</p>
+        <div class="group relative aspect-[3/4] rounded-2xl overflow-hidden linen-card">
+          <img src="images/weddings.jpg" alt="Bridal and Wedding Florals" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 via-black/20 to-transparent p-4">
+            <p class="font-serif-editorial text-2xl text-white">Weddings</p>
+          </div>
         </div>
-        <div class="aspect-[3/4] rounded-2xl linen-card flex flex-col items-center justify-center p-6 text-center">
-          <span class="text-4xl mb-3">🏺</span>
-          <p class="font-serif-editorial text-xl">Custom Pottery</p>
+
+        <div class="group relative aspect-[3/4] rounded-2xl overflow-hidden linen-card">
+          <img src="images/greenhouse.jpg" alt="Hothouse Blooms and Greenery" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 via-black/20 to-transparent p-4">
+            <p class="font-serif-editorial text-2xl text-white">Greenhouse Blooms</p>
+          </div>
         </div>
-        <div class="aspect-[3/4] rounded-2xl linen-card flex flex-col items-center justify-center p-6 text-center">
-          <span class="text-4xl mb-3">🌾</span>
-          <p class="font-serif-editorial text-xl">Wildflowers</p>
+
+        <div class="group relative aspect-[3/4] rounded-2xl overflow-hidden linen-card">
+          <img src="images/wildflowers.jpg" alt="Seasonal Wildflowers" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 via-black/20 to-transparent p-4">
+            <p class="font-serif-editorial text-2xl text-white">Wildflowers</p>
+          </div>
         </div>
-        <div class="aspect-[3/4] rounded-2xl linen-card flex flex-col items-center justify-center p-6 text-center">
-          <span class="text-4xl mb-3">🪴</span>
-          <p class="font-serif-editorial text-xl">Office Installs</p>
+
+        <div class="group relative aspect-[3/4] rounded-2xl overflow-hidden linen-card">
+          <img src="images/office-desk.jpg" alt="Office and Reception Botanical Installs" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 via-black/20 to-transparent p-4">
+            <p class="font-serif-editorial text-2xl text-white">Office Installs</p>
+          </div>
         </div>
       </div>
     </div>
